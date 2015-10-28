@@ -14,6 +14,20 @@ Caruselul literelor este un joc interactiv in care utilizatorul construieste cuv
 * Verbe la moduri nepersonale
 
 ****
+
+**Structura echipei:**
+
+* Roman Alexandru Costin  **Team leader**
+* Dinu Dan George         **Dezvoltator**
+* Selaru Alexandru **Tester**
+* Fetisleam Asli   **Dezvoltator**
+* Manole Miruna **Dezvoltator**
+* Silaghi Alexandru **Dezvoltator**
+
+****
+
+
+****
 Limbajul folosit pentru proiect: Java
 
 **Resurse:**
