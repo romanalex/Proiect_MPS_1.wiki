@@ -1,1 +1,18 @@
-# Header Caruselul literelor
+# Caruselul literelor
+
+## Descriere
+
+Caruselul literelor este un joc interactiv in care utilizatorul construieste cuvinte cu ajutorul a 9 zaruri. Cuvintele au o lungime minima de 4 si maxima de 9 caractere.
+
+**Reguli de construire ale cuvintelor:**
+
+* Substantive in cazul nominativ, singular, nearticulat.
+* Adjective la singular.
+* Numerale la singular
+* Pronume
+* Conjunctii si prepozitii
+* Verbe la moduri nepersonale
+
+****
+
+Link catre mai multe detalii : <http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1/>
