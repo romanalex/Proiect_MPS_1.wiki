@@ -15,8 +15,8 @@ Caruselul literelor este un joc interactiv in care utilizatorul construieste cuv
 
 ****
 
-Resurse:
+**Resurse:**
 
-Arhiva de cuvinte dexonline - https://dexonline.ro/scrabble?form=&locVersion=5.0&submitButton=verific%C4%83
+* Arhiva de cuvinte dexonline - https://dexonline.ro/scrabble?form=&locVersion=5.0&submitButton=verific%C4%83
 
 Link catre mai multe detalii : <http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1/>
