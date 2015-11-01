@@ -27,7 +27,6 @@ Caruselul literelor este un joc interactiv in care utilizatorul construieste cuv
 ****
 
 
-****
 Limbajul folosit pentru proiect: Java
 
 **Resurse:**
