@@ -17,12 +17,12 @@ Caruselul literelor este un joc interactiv in care utilizatorul construieste cuv
 
 **Structura echipei:**
 
-* Roman Alexandru Costin  **Team leader**
+* Roman Alexandru Costin  **Dezvoltator**
 * Dinu Dan George         **Dezvoltator**
 * Selaru Alexandru **Tester**
 * Fetisleam Asli   **Dezvoltator**
 * Manole Miruna **Dezvoltator**
-* Silaghi Alexandru **Dezvoltator**
+* Silaghi Alexandru **Team Leader**
 
 ****
 
