@@ -34,3 +34,34 @@ Limbajul folosit pentru proiect: Java
 * Arhiva de cuvinte dexonline - https://dexonline.ro/scrabble?form=&locVersion=5.0&submitButton=verific%C4%83
 
 Link catre mai multe detalii : <http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1/>
+
+****
+
+## Intalnire proiect 04.11.2015
+
+Arhitectura proiectului si impartirea taskurilor
+11.04.2015/9:00-9:30 AM
+
+== Agendă ==
+- arhitectura proiectului la nivel de clasa (stabilirea claselor, atributele si metodele lor)
+- impartirea taskurilor
+
+== Participanți ==
+
+Silaghi Alexandru
+Fetisleam Asli
+Roman Alexandru
+
+== Discuții ==
+
+
+SAM: Dupa modelul initial pus de Dan Dinu pe Git  , clasa zar ar trebui sa abia un vector de caractere  de dimensiune 6 , in care sa se tina fetele zarului, un caracter care sa fie fata activa,o metoda de setare random a fetei
+SAM: Hai sa vorbim de clasa controller.
+RAC: Ce-a mai importanta caracteristica a clasei controller este instantierea si controlarea zarurilor, totusi sa vedem cum o sa comunicam interfata, in functie de  protocolul cerut de interfata.
+FA  :  Mai avem nevoie si de o clasa separata care sa verifice validitatea cuvintelor.
+SAM: Stabilirea taskurilor nu o putem face azi datorita numarului redus de persoane de fata.
+
+== Decizii/concluzii ==
+
+Am stabilit in proportie de 60% structura proiectului.
+Nu am putut sa impartim taskurile deoarece nu suntem suficienti la intalnire.
