@@ -15,6 +15,10 @@ Caruselul literelor este un joc interactiv in care utilizatorul construieste cuv
 
 ****
 
+**Diagrama arhitecturala**
+![](http://postimg.org/image/r2j3k89g7)
+
+****
 **Structura echipei:**
 
 * Roman Alexandru Costin  **Dezvoltator**
