@@ -35,6 +35,7 @@ Limbajul folosit pentru proiect: Java
 
 Link catre mai multe detalii : <http://elf.cs.pub.ro/mps/wiki/proiect/proiect-1/>
 
+Document SDD : <https://docs.google.com/document/d/1SeXxgOBBQwlEpRTHs2Rj_4i8xlGg_w_0OGc-67wvj78>
 ****
 
 ## Intalnire proiect 04.11.2015
