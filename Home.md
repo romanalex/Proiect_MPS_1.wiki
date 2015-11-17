@@ -16,7 +16,7 @@ Caruselul literelor este un joc interactiv in care utilizatorul construieste cuv
 ****
 
 **Diagrama arhitecturala**
-![](http://postimg.org/image/r2j3k89g7)
+![](http://s23.postimg.org/x3gshaw2j/Arh_Img.png)
 
 ****
 **Structura echipei:**
